@@ -1,0 +1,614 @@
+
+ 
+/* https://www.figma.com/design/3MoHvmKE0i5XV3K4jcca5t/Business-Solutions?node-id=0-1&t=6BPIAoph7yyZsotp-1 */
+
+body{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+.navbar{
+
+  
+}
+.navbar-collapse,
+.navbar-bar,
+.nav-link {
+  justify-content: center;
+  margin-right: 30px;  
+  
+}
+
+.nav-link:hover{
+  transition: ease-in-out;
+  color:black;
+  text-decoration-line: underline;
+  text-decoration-color: #f41a0b;
+}
+
+.dropdown-item:hover{
+background-color: #f21a0a;
+}
+
+ .gradient-btn {
+      /* display: inline-block; */
+      padding: 5px 15px;
+      font-size: 18px;
+      color: white;
+      text-align: center;
+      text-decoration: none;
+      border-radius: 20px;
+      cursor: pointer;
+      /* background: linear-gradient(50deg, black, red);
+      background-size: 200% 100%;
+      background-position: left; */
+       background-image: linear-gradient(to right, #601b08, #f21a0a);
+      transition: background-position 1s ease-in-out;
+      border-style: none;
+    }
+
+    .gradient-btn:hover {
+      /* background-position: left; */
+       background-image: linear-gradient(to left, #601b08, #f41a0b);
+    }
+
+.header{
+ background-color:rgb(250, 244, 244);
+ background-size: cover;
+  
+}
+
+ @media  (max-width: 767.98px)  {
+ .header_img{
+    margin-top: 30px;
+  }
+}
+
+.banner-text p{
+font-family: Raleway;
+font-size: 16px;
+font-weight: 300;
+line-height: 18.78px;
+text-align: left;
+}
+
+ 
+
+.header-text{
+font-family: Raleway;
+font-size: 50px;
+font-weight: 900;
+line-height: 58.7px;
+text-align: left;
+margin-bottom: 3rem; 
+} 
+
+
+ 
+.h1_text{
+  color: red;
+}
+
+.banner-items{
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+.about_section,.about_section_story,.bank__sections{
+  margin-top:5rem;  
+  padding-left: 10%; 
+  padding-right: 10%;
+}
+ 
+ 
+.about_img:hover{
+  transition: ease-in-out;
+  transition-duration: 0.7s;
+}
+
+.about_text, .footer__text{
+font-family: Raleway;
+font-size: 14px;
+font-weight: 300;
+line-height: 16.44px;
+text-align: left; 
+} 
+
+.btn-text{
+  color:black;
+  display: inline-block;
+  text-decoration: none;
+  border-bottom: 1px solid white;
+  padding: 3px;
+  transition: all .2s; }
+
+.btn-text-offer{
+  color:black;
+  font-size: medium;
+  display: inline-block;
+  text-decoration: none;
+  border-bottom: 1px solid white;
+  padding: 3px;
+  transition: all .2s; }
+
+/* .item :hover {
+  background-color:black;
+  box-shadow: 5px 5px 3px rgba(0 0 0 / 0.2);  
+  
+} */
+
+
+.offer_img{
+  padding-left: 50px;
+  position:relative;
+   
+  justify-content: center;
+  align-items: center;
+}
+
+
+ 
+  .about_icon{
+    margin-top: 1rem;
+    backface-visibility: hidden;
+    float:right;
+     
+    position: relative;
+    overflow: hidden;
+  }
+  .about_paragraph{
+    line-height: 20px;
+  font-size:12px;
+  margin-top: 30px;
+  }
+  .about__card {
+         
+background-color: red;
+     font-size: rem;
+        font-weight: 500;
+        text-align:left;
+        color:white;
+        position: absolute;
+        margin-left: -1rem;
+         
+        width: 18%;
+         /* height: 10vh;  */
+        border-radius:5px;
+     padding: 0%;
+    }
+  @media  (max-width: 767.98px) {
+  .about__card {
+background-color: transparent;
+ 
+  }  
+  }
+.about__card-span{
+font-weight: 600px;
+}
+.about__years{
+       font-weight: 400px; 
+        color:white;
+    
+}
+.about__experience{
+  margin-left: 50px;
+  color:white;
+}
+@media  (max-width: 767.98px) {
+  .about__experience,.about__years {
+color: transparent;
+ 
+  }  
+  }
+
+.about__card-span {
+        padding: 1rem 1.3rem;
+        -webkit-box-decoration-break: clone;
+        box-decoration-break: clone;}
+
+  .offer_section{ 
+    margin-top:5rem;
+
+    .row{
+      display: flex;
+    }
+  }
+ 
+ 
+  .offer-strategy,.Insights{
+    color: red;
+     
+  }
+.first-col{
+  h2{
+    font-weight: 900px;
+    margin-top: 50px;
+    font-size: 28px;
+    font-weight: bolder;
+  }
+}
+  
+
+   .offer-box{
+    width: 200px;
+    height: 50%;
+    padding: 20px 20px 20px 20px;
+    gap: 20px;
+    border-radius: 10px 10px 10px 10px;
+    border: 1px 0px 0px 0px;
+    opacity: 0px;
+    margin: 5px !important;
+     background-color:rgb(238, 238, 238);
+     box-shadow: 2px 2px 2px 2px #ccc;
+  img{
+    padding-left:40px;
+  }
+  h6{
+    padding-right: 15px;
+  }
+  p{
+   
+    padding: 3px;
+    font-family: Raleway;
+    font-size: 12px;
+    font-weight: 100;
+/* line-height: 16.44px; */
+    justify-content: center;
+    color: black;
+  }
+  }
+
+  
+
+   .offer-box:hover{
+    color: white; 
+    background: black;
+
+    p{
+      color: white;
+    }
+    a{
+      color: white;
+    }
+      
+  }
+.btn-text-offer:hover{
+background-color: red;
+}
+ 
+  .footer{
+    padding:10px; 
+    margin-bottom: 5px;
+  }
+
+  .client_section,.footer{
+    padding: 40px;
+    margin-top:5rem;
+    height: 30rem;
+    background-color:rgb(250, 244, 244);
+  }
+   @media  (max-width: 767.98px)  {
+ .footer{
+    padding: 40px;
+    margin-top:5rem;
+    height: 65rem;
+    background-color:rgb(250, 244, 244);
+  }
+ .client_section{
+    padding: 40px;
+    margin-top:5rem;
+    height: 50rem;
+    background-color:rgb(250, 244, 244);
+  }
+
+   }
+ 
+
+ 
+
+  .client{
+    background-color:white;
+    width: 35rem;
+  }
+  
+  .client_text{
+    margin-top: 7rem;
+      font-size: 2rem;
+    font-weight: 800; 
+  }
+
+  @media  (max-width: 767.98px) {
+  .client{
+    background-color:white;
+    width: 35rem;
+    position: relative;
+    position:absolute;
+  }
+
+  .client__paragraph{
+    width: 220px;
+  }
+} 
+  .offer_img{
+    padding: 20px;
+  }
+   
+
+  
+    @media  (max-width: 767.98px) {
+    .business-card{
+     padding-left:80px;
+    }
+  }
+
+  .latest_section{
+     margin-top:5rem;
+     
+     h2{
+     text-align: center;
+      padding: 2rem;
+       font-weight: 800;
+     font-size: 2rem;
+     }
+
+     .h6{
+      font-weight: 800px;
+     }
+  }
+
+  @media  (max-width: 767.98px) {
+    .latest_section{
+     margin-top:5rem;
+    
+     position: relative;
+     h2{
+     text-align: center;
+      padding: 2rem;
+       font-weight: 800;
+     font-size: 2rem;
+     }
+
+     .h6{
+      font-weight: 800px;
+     }
+  }
+} 
+  
+  .latest__text h6{
+font-weight: 800;
+ 
+  }
+.latest__text{
+padding: 1rem
+}
+  
+  .latest__item{
+        border-top-left-radius: 3px;
+        border-top-right-radius: 3px;
+        position: relative;
+  
+  }
+
+  .latest_makeup{
+    top: 0;
+    left: 0;
+    width: 100%;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    border-radius: 3px;
+    overflow: hidden; 
+    box-shadow: 0 1.5rem 4rem rgba(0, 0, 0, 0.15); 
+  }
+
+
+  .latest_pic{
+    background-size: cover;
+    height: 15rem;
+    /* background-blend-mode: screen;  */
+    border-top-left-radius: 3px;
+    border-top-right-radius: 3px;
+   }
+    
+  .latest_pic-1{
+    background-image: url(img/latest.svg);
+      }
+
+      .viewall{
+        text-align: center;
+      padding: 2rem;
+      margin-top: 2rem;
+      }
+      .bank__sections{
+        text-align: center;
+        img{
+          height: 100px;
+          margin: -20px;
+        }
+      }
+
+  .card__heading {
+         
+background-color: red;
+     font-size: 1rem;
+        font-weight: 500;
+        text-align:center;
+        color:white;
+        position: absolute;
+        top: 13rem;
+        right: 1rem;
+        width: 22%;
+         /* height: 10vh;  */
+        border-radius:5px;
+     padding: 0%;
+    }
+.card__heading-span {
+        padding: 1rem 1.3rem;
+        -webkit-box-decoration-break: clone;
+        box-decoration-break: clone;
+      }
+ @media  (max-width: 767.98px) {
+  .bank{
+     margin-bottom: 60px;
+  }
+} 
+
+   
+
+/* ABOUT PAGE */
+
+.about__header img{
+  width: 100%;
+  background-size: cover;
+  background-position: top;
+  position: relative;
+}
+
+.about__header-text{
+  position: fixed;
+  top: 30%;
+  left: 10%;
+  position: absolute;  
+  color: white;
+  font-size: 2rem;
+  font-weight: 600;    
+}
+
+@media  (max-width: 767.98px) {
+  .about__header-text{
+  position: fixed;
+  top: 20%;
+  left: 10%;
+  position: absolute;  
+  color: white;
+  font-size: 2rem;
+  font-weight: 600;   
+  }
+}
+
+@media  (max-width: 767.98px) {
+  .about_icon{
+  position: fixed;
+  /* top: 15%; */
+  left: 10%; 
+  }
+}
+
+.section{
+  padding-left: 5rem;
+  padding-right: 5rem;
+}
+.ourpeople{
+  font-size: 3rem;
+  font-weight: 1000;
+  margin-top: 5rem;
+}
+.people{
+  color: red;
+}
+
+
+/* outsourcing page */
+.intro-text{
+  font-weight: 800;
+  font: bold;
+}
+
+/* Career page */
+ .career_pic-1{
+    background-image: url(img/career1.svg);
+      }
+ .career_pic-2{
+    background-image: url(img/career2.svg);
+      }
+ .career_pic-3{
+    background-image: url(img/career3.svg);
+      }
+  
+/* LEGAL PAGE */
+.legal_pic-2{
+   background-image: url(img/legal2.svg);
+}
+.legal_pic-3{
+   background-image: url(img/legal3.svg);
+}
+.legal_pic-4{
+   background-image: url(img/legal4.svg);
+}
+.legal_pic-5{
+   background-image: url(img/legal5.svg);
+}
+.legal_pic-6{
+   background-image: url(img/legal6.svg);
+}
+
+/* RESOURCE PAGE */
+
+   .resource_pic-1{
+    background-image: url(img/rescource1.svg);
+      }
+ .resource_pic-2{
+    background-image: url(img/resource2.svg);
+      }
+ .resource_pic-3{
+    background-image: url(img/resource3.svg);
+      }
+.download{
+   text-align:left;       
+}
+
+/* TALENT PAGE */
+.talentstrategy,.recuitment{
+width: 400px;
+    height: 90%;
+    padding: 20px 20px 20px 20px;
+    gap: 20px;
+    border-radius: 10px 10px 10px 10px;
+    border: 1px 0px 0px 0px;
+    opacity: 0px;
+    margin: 5px !important;
+     background-color:rgb(238, 238, 238);
+     box-shadow: 2px 2px 2px 2px #ccc; 
+     line-height: 20px;
+  font-size:12px;
+}
+
+ 
+.talentstrategy:hover{
+    color: white; 
+    background: black;
+
+    p{
+      color: white;
+    }
+    a{
+      color: white;
+    }
+
+    .offer_icon{
+      color: white;
+    }
+      
+  }
+
+  .recuitment:hover{
+    color: white; 
+    background: black;
+
+    p{
+      color: white;
+    }
+    a{
+      color: white;
+    }
+      
+  }
+@media  (max-width: 767.98px) {
+  .talentstrategy{
+   padding: 10px 10px 10px 10px;
+   margin-right: 15rem;
+}
+}
+  /* CONTACTPAGE */
+.form-input{
+  
+}

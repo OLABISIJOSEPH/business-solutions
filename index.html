@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width, initial-scale=1.0">
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <!-- Owl Carousel CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+  <!-- Owl Carousel JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+  <!-- IMAGE CHANGER -->
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js"></script>
+
+<!-- FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@300;400;500;600;700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  
+    <!-- MY STYLE -->
+
+
+  <link rel="stylesheet" href="bootstrap-5.3.1-dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="style.css">
+   
+ 
+  <title>business</title>
+
+  
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"> <img src="img/logo.svg" alt="Logo" class="logo"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link"    href="index.html">HOME</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">ABOUT</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                SERVICE
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="talent.html">Talent Acquisition</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="assess.html">Assesment Solutions</a></li>
+                <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="outsourcing.html">Outsourcing Solutions</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="resource.html">RESOURCES</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="career.html"> CAREERS</a>
+            </li>
+             <a href=" contact.html" >
+            <button class="gradient-btn">Contact</button>
+          </a> 
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="header">
+      <div class="container">
+      <div class="row banner-items">
+        <div class="col-md-6 banner-text">
+           <h1 class="header-text">
+            Future-Proof Your <br>
+            <span class="h1_text"> Business With <br></span>
+            Expert Consulting
+           </h1>
+           <P> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolorum nesciunt cumque   praesentium quos, aut sit eligendi quis sequi deserunt iure.</P>
+
+          <form action="/get-started" method="post">
+            <div class="input-group">
+              <input type="email" class="form-control" id="email" name="email" placeholder="Enter email address" required>
+              <button class="btn btn-dark" type="submit">Get Started Now</button>
+            </div>
+          </form>
+          </div>
+          <div class=" col-md-6">
+          <img id="image-slider" class="header_img" src="img/banner1.svg" alt="header_img" width="85%" >
+          </div>  
+        </div>
+       
+          <script>
+            const images = [
+              "img/banner1.svg",
+              "img/banner2.svg",
+              "img/banner3.svg"
+            ];
+
+            let currentIndex = 0;
+
+            function changeImage() {
+              currentIndex = (currentIndex + 1) % images.length;
+              document.getElementById("image-slider").src = images[currentIndex];
+            }
+
+            setInterval(changeImage, 1500);
+          </script>
+        </div>
+      </div>
+  
+    <div class="about_section">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4">
+            <div class="row">
+              <div class="col-md-2">
+                <img src="img/bulb.svg" alt="Description of SVG" class="about_icon" />
+              </div>
+              <div class="col-md-8">
+                <h6>Business Idea</h6>
+                <!-- <span class=""> <b> Business Idea</b> </span> -->
+                <p class="about_text"> Lorem ipsum dolor sit amet consectetur. Nibh nibh pellentesque in magna lacus aliquam. Elementum</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+           
+            <div class="row">
+              <div class="col-md-2">
+                <img src="img/Group 4.svg" alt="Description of SVG" class="about_icon" />
+
+              </div>
+              <div class="col-md-8">
+              <h6>Customer Strategy</h6>
+                <!-- <span class=""> <b>Customer Strategy</b> </span> -->
+                <p class="about_text"> Lorem ipsum dolor sit amet consectetur. Nibh nibh pellentesque in magna lacus aliquam. Elementum</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+           
+            <div class="row">
+              <div class="col-md-2">
+                <img src="img/Group 6.svg" alt="Description of SVG" class="about_icon" />
+
+              </div>
+              <div class="col-md-8">
+                <h6>Business Success</h6>
+                <!-- <span class=""> <b> Business Success</b> </span> -->
+                <p class="about_text">Lorem ipsum dolor sit amet consectetur. Nibh nibh pellentesque in magna lacus aliquam. Elementum</p>
+              </div>
+            </div>
+          </div>
+          </div>
+          </div>
+          </div>
+
+          <div class="about_section_story">
+            <div class="container">
+              <div class="row">
+                <div class="col-md-6">
+                  <div class="row">                     
+                      <p class="about__card">
+                        <span class="card-number"> 15+</span>
+                        <span class="about__years">years of <br> <span class="about__experience">Experience</span> </span> 
+                      </p>            
+                  </div>
+                  <img src="img/Group7.svg" alt="Description of SVG" class="about_img img-fluid" width="">                
+                </div>                
+                <!-- <div class="col-md-2"></div> -->
+                <div class="col-md-6">
+                  <h2> We are HR Business Partners <br>in Business Transformation</h>
+                    <p class="about_paragraph">Lorem ipsum dolor sit amet consectetur. Et non ac eget vestibulum nunc adipiscing elementum. Nec tristique metus sit
+                      nullam laoreet feugiat risus commodo suspendisse. Morbi vulputate nunc leo sit interdum. Integer amet enim amet metus
+                      gravida in. Nunc mattis arcu ac eget nunc lectus egestas nibh hac. Praesent molestie vel ultrices feugiat id id amet
+                      curabitur. Sapien cras ornare facilisis vitae adipiscing tincidunt dui aenean. Sit bibendum eu neque malesuada
+                      accumsan.
+                      Id id purus et scelerisque. In id lectus et dui ipsum aliquet. Est in eleifend cursus sagittis donec cras metus.
+                      Faucibus et eget tellus nibh tristique. Felis vitae eget scelerisque vel egestas orci urna sodales fringilla. Lectus a
+                      enim pellentesque massa volutpat adipiscing pulvinar hac porttitor. Nunc nulla pulvinar molestie proin sed et. Arcu
+                      eleifend</p>
+                    <a href="about.html">
+                      <button class="gradient-btn">Learn more</button>
+                    </a>
+                </div>
+              </div>
+            </div>
+          </div>
+  
+  <section>
+    <div class="container mt-5">
+      <div class="business-offer">
+        <div class="row">
+          <div class="col-md-4">
+            <div class="first-col">
+              <h2>We offer Businesses <span class="offer-strategy">Strategic Consulting</span> for Bolstered
+              Strength and
+              Success</h2>
+            </div>
+          </div>
+
+          <div class="col-md-8 business-card">
+            <div class="row ">
+              <div class="col-md-4 offer-box  ">
+          <img src="img/outsource.svg" alt="Description of SVG" class=" ">
+          <h6> Outsourcing Solutions</h6>
+          <p class="offer__text">
+            Our clients engage us when they require our expertise in full-scale provision and ownership of HR
+            processes,Payroll processes and expatriate process management.
+            <a href="#" class="btn-text-offer">Learn more &nearr;</a>
+          </p>
+              </div>
+
+              <div class="col-md-4 offer-box ">
+          <img src="img/outsource.svg" alt="Description of SVG" class=" ">
+          <h6 class=" "> Outsourcing Solutions</h6>
+          <p class="offer__text">
+            Our clients engage us when they require our expertise in full-scale provision and ownership of HR
+            processes,Payroll processes and expatriate process management.
+            <a href="#" class="btn-text-offer">Learn more &nearr;</a>
+          </p>
+              </div>
+
+              <div class="col-md-4 offer-box  ">
+          <img src="img/outsource.svg" alt="Description of SVG" class=" ">
+          <h6 class=" "> Outsourcing Solutions</h6>
+          <p class="offer__text">
+            Our clients engage us when they require our expertise in full-scale provision and ownership of HR
+            processes,Payroll processes and expatriate process management.
+            <a href="#" class="btn-text-offer">Learn more &nearr;</a>
+          </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+
+
+     <div class="client_section ">
+      <div class="container ">
+      <div class="row ">
+      
+        <div class="col-md-7">
+          <div class="">
+          <div class="row client">
+            <div class="col-md-6"> 
+              <img src="img/client.svg" alt="Description of SVG" class="offer_img img-fluid">
+            </div>
+            <div class="col-md-5">
+              <img src="img/star.svg" alt="Description of SVG" class="offer_img">
+              <p class="about_paragraph client__paragraph">Lorem ipsum dolor sit amet consectetur. Et non ac eget vestibulum nunc adipiscing elementum.
+                Nec tristique metus sit
+                nullam laoreet feugiat risus commodo suspendisse. Morbi vulputate nunc leo sit interdum ipsum etraty biunytht saeds
+                ion</p>
+              
+              <b>John Toyosi Adam </b> <br>
+              <i>(Data Analyst)</i>
+            </div>
+          </div> 
+        </div>
+      </div>
+
+      <div class="col-md-5">
+        <h1 class="client_text">What <span class="offer-strategy">Some </span> of Our <br>Clients Are Saying”</h1>
+        <p>Lorem ipsum dolor sit amet consectetur. Et non ac <br>eget vestibulum nunc adipiscing elementum. Nec<br> tristique
+        </p>
+      </div>
+
+      </div>
+      </div>
+    </div>
+
+     
+  <div class="latest_section">
+    <div class="container">
+        <h2> Latest <span class="Insights"> Insights</span> and Updates</h2>
+    <div class="row  mt-3">
+        <div class="col ">
+          <div class="latest__item  ">
+            <div class="latest_makeup"> 
+              <div class="latest_pic  latest_pic-1"></div>
+              <h4 class="card__heading">
+                <span class="card__heading-span card__heading-span--1"> 20 <br>
+                  June </span>
+              </h4>
+              <div class="latest__text">
+                <h6 class="">Fostering Digital Culture</h6>
+                <p> Lorem ipsum dolor sit amet consectetur. Et non ac eget vestibulum nunc adipiscing elementum. Nec
+                  tristique</p>
+
+                  <a href="#" class="btn-text">Learn more &nearr;</a>
+                </div>
+            </div> 
+          </div> 
+        </div>
+        <div class="col-md-4">
+          <div class="latest__item  ">
+            <div class="latest_makeup"> 
+              <div class="latest_pic  latest_pic-1"></div>
+              <h4 class="card__heading">
+                <span class="card__heading-span latest__heading-span--1"> 20 <br>
+                  June </span>
+              </h4>
+              <div class="latest__text">
+                <h6 class="">Fostering Digital Culture</h6>
+                <p> Lorem ipsum dolor sit amet consectetur.Et non ac eget vestibulum nunc adipiscing elementum. Nec
+                  tristique</p>
+
+                  <a href="#" class="btn-text">Learn more &nearr;</a>
+                </div>
+            </div> 
+          </div> 
+        </div>
+        <div class="col ">
+          <div class="latest__item  ">
+            <div class="latest_makeup"> 
+              <div class="latest_pic  latest_pic-1"></div>
+              <h4 class="card__heading">
+                <span class="card__heading-span card__heading-span--1"> 20 <br>
+                  June </span>
+              </h4>
+              <div class="latest__text">
+                <h6 class="">Fostering Digital Culture</h6>
+                <p> Lorem ipsum dolor sit amet consectetur. Et non ac eget vestibulum nunc adipiscing elementum. Nec
+                  tristique</p>
+
+                  <a href="#" class="btn-text">Learn more &nearr;</a>
+                </div>
+            </div> 
+          </div> 
+        </div>
+  </div>
+  </div>
+  </div>
+
+  <div class="viewall">
+    <div class="container">
+     <a href="legal.html">
+       <button class="gradient-btn">View all</button>
+     </a>
+    </div>
+  </div>
+
+
+  <div class="bank__sections mt-5">
+  <div class="row ">
+    <div class="col-md-3 bank">
+      <img src="img/gtb.png" alt=" " class="">
+    </div>
+    <div class="col-md-3 bank">
+      <img src="img/uba.png" alt=" " class="">
+    </div>
+    <div class="col-md-3 bank">
+      <img src="img/sterling.png" alt=" " class="">
+    </div>
+    <div class="col-md-3 bank">
+      <img src="img/heritage.png" alt=" " class="">
+    </div>
+     
+  </div>
+  </div>
+  
+
+  <div class="footer">
+    <div class="container">
+    <div class="row footer-text1">
+      <div class="col-md-4">
+        <a class="navbar-brand" href="index.html"> <img src="img/footer-logo.svg" alt="Logo" class="logo"></a>
+        <p class="footer__text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident praesentium culpa magnam doloribus ut! Quis nihil, quisquam, molestiae optio ratione inventore culpa atque sed adipisci sit odio alias id temporibus.</p>
+      </div>
+      <div class="col-md-1">
+        <h5> <a> Quick Links</a></h5>
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="careers.html"> Careers</a>
+        
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+          </li>
+        </ul>
+      </div>
+      
+
+      <div class="col-md-3">
+         <h5> <a> Services</a></h5>
+      
+      <ul class="navbar-nav">
+         
+        <li class="nav-item">
+          <a class="nav-link" href="talent.html">Talent Acquisition</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="assess.html"> Assesment Solutions</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="outsourcing.html"> Outsourcing Solutions</a>
+      
+        <li class="nav-item">
+          <a class="nav-link" href="#">Talent Solutions</a>
+        </li>
+        </li>
+      </ul>
+      </div>
+
+      <div class="col-md-4">
+        <h5> <a> Contact Us</a></h5>
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" href="#"> <span>&#128222;
+              </span>08121553959 , 09086477777</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#"> <span>&#9993;
+                     </span>nfo@bpsolutionsafrica.com</a>
+          </li>
+          <!-- <li class="nav-item"> -->
+            <p class=""> Glendale Offices, 4 Babatope Bejide Street,Off Fola Osibo, Lekki Phase,Lagos, Nigeria.</p>
+        
+          
+          
+        </ul>
+      </div>
+      <hr>
+      <div class="row">
+        <div class="col-md-6">
+          <p> <span>&#169;</span>BP Business Solutions. 2024. All Rights Reserved</p>
+        </div>
+        <div class="col-md-3"></div>
+      <div class="col-md-3">
+        <div class="social">
+          <a href="#"><img src="img/istagram.svg" alt="" class=""></a>
+          <a href="#"><img src="img/Facebook.svg" alt="" class=""></a>
+        <a href="#"><img src="img/twitter.svg" alt="" class=""></a>
+         <a href="#"><img src="img/linkedin.svg" alt="" class=""></a>
+        </div>
+        
+      </div>
+      </div>
+    </div>
+  </div>
+  </div>
+
+</body>
+</html> 

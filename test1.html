@@ -1,0 +1,35 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src=""></script>
+ </head>
+ <body>
+  <script>
+    let currentNumber = 1;
+      const displayElement = document.getElementById("numberDisplay");
+
+      // Function to update the displayed number
+      function updateDisplay() {
+        displayElement.textContent = currentNumber;
+      }
+
+      // Function for the 'Next' button
+      function nextNumber() {
+        currentNumber++;
+        updateDisplay();
+      }
+
+      // Function for the 'Previous' button
+      function previousNumber() {
+        if (currentNumber > 1) { // Ensure the number doesn't go below 1
+          currentNumber--;
+          updateDisplay();
+        }
+      }
+
+  </script>
+ </body>
+ </html>
